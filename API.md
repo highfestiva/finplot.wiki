@@ -38,3 +38,5 @@ def show(qt_exec=True)
 def play_sound(filename)
 def screenshot(file, fmt='png')
 ```
+
+See [Settings](https://github.com/highfestiva/finplot/wiki/Settings) if you need to dig deeper.
