@@ -40,6 +40,14 @@ See [[examples|Examples]] page.
 See [[snippets|Snippets]] page.
 
 
+## Documentation
+See [[API|API]] or [[settings|Settings]] pages.
+
+
+## Tutorials
+See the [[intro tutorial|Tutorial 1]].
+
+
 ## Screenshots 
 ![feature1](https://raw.githubusercontent.com/highfestiva/finplot/master/feature1.png)
 
