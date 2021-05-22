@@ -131,3 +131,4 @@ fplt.show()
 ```
 The `_ochl` part is short for open, close, high, low — i.e. the order of columns to the candlestick plot function.
 
+[[img/tut01.png]]
