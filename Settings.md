@@ -5,7 +5,7 @@ The library has settings (global variables). These might change during an update
 significant_decimals = 8 # how many digits to show
 significant_eps = 1e-8 # default Y-step
 max_zoom_points = 20 # number of visible candles when maximum zoomed in
-top_graph_scale = 2 # top axis is bigger than the others
+axis_height_factor = {0: 2} # top axis is twice as tall as the others
 clamp_grid = True # clamp crosshair by default, press g to toggle
 right_margin_candles = 5 # whitespace at the right-hand side
 side_margin = 0.5 # show half a period on each side of the center of a candle
